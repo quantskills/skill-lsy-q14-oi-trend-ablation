@@ -15,7 +15,7 @@ tags: [quant, alpha, production, future, trend, open-interest]
 
 - 文件路径：`生产产物/数据库.parquet`（相对本 skill 根目录）
 - 数据格式：Parquet
-- 更新频率：每交易日结算后（`scripts/refresh_production.py` 由调度器触发）
+- 更新频率：每交易日结算后（`开发产物/scripts/refresh_production.py` 由调度器触发）
 - 交易日口径：**最新已结算交易日**（当日 `settlement` 未发布时不出信号，自动回退一日）
 - 生成方式：`开发产物/scripts/refresh_production.py`，复用已验收的 `factor.py` 特征与权重逻辑；
   研究窗口（2016–2025）冻结不变，只增量拉取研究窗口之后的行情

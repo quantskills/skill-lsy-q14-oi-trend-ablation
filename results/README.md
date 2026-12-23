@@ -24,7 +24,7 @@
 
 | 没带 | 原因 |
 |---|---|
-| `panel.parquet`（5.5MB） | 平台行情数据不适合直接再分发；用 `scripts/factor.py` 一次拉齐 |
+| `panel.parquet`（5.5MB） | 平台行情数据不适合直接再分发；用 `开发产物/scripts/factor.py` 一次拉齐 |
 | `signals.parquet`（10MB） | 由面板可完全重算，属中间产物 |
 | `bt_positions.csv`（4MB） | 逐日逐品种权重，可由 `backtest.py` 重算 |
 | `bt_conditional.csv`（1.8MB） | 逐调仓日条件收益原表；`extreme_cases.csv` 已是它的摘要 |
